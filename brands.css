@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Body */
+  body {
+    background-color: #f8f9fa;
+    color: #333;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #111;
+    color: #fff;
+  }
+  .navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  .navbar .nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .navbar .logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  
+  /* Brands Section */
+  .brands-page {
+    padding: 80px 50px;
+    text-align: center;
+  }
+  .brands-page h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  .brands-page p {
+    font-size: 1.1rem;
+    margin-bottom: 50px;
+    color: #555;
+  }
+  
+  /* Logo Grid */
+  .logo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 30px;
+    justify-items: center;
+  }
+  .logo-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 140px;
+    text-align: center;
+  }
+  .logo-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+  .logo-card span {
+    display: block;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  .logo-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+  }
+  .footer-links {
+    margin: 20px 0;
+  }
+  .footer-links a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+  }
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  
